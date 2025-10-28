@@ -1,0 +1,51 @@
+/* Risk level field colors */
+.risk-low .control-input {
+	background-color: #d4f8d4 !important;
+	border-left: 4px solid #28a745 !important;
+}
+
+.risk-normal .control-input {
+	background-color: #fff9e6 !important;
+	border-left: 4px solid #ffc107 !important;
+}
+
+.risk-high .control-input {
+	background-color: #ffe6e6 !important;
+	border-left: 4px solid #dc3545 !important;
+}
+
+/* AI Prediction tab colors */
+.tab-low {
+	border-left: 4px solid #28a745 !important;
+}
+
+.tab-normal {
+	border-left: 4px solid #ffc107 !important;
+}
+
+.tab-high {
+	border-left: 4px solid #dc3545 !important;
+}
+
+/* Highlight AI fields */
+.custom_ai_delay_prediction {
+	background-color: #f8f9fa !important;
+}
+
+/* Prediction button styling */
+.btn-predict-delay {
+	background-color: #7575ff !important;
+	color: white !important;
+	border: 1px solid #6565e5 !important;
+}
+
+/* Status indicator colors */
+.status-delayed {
+	color: #dc3545;
+	font-weight: bold;
+}
+
+.status-ontime {
+	color: #28a745;
+	font-weight: bold;
+}
